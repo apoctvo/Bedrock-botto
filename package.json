@@ -1,0 +1,11 @@
+{
+  "name": "bds-afk-bot",
+  "version": "1.0.0",
+  "main": "bedrock.js",
+  "scripts": {
+    "start": "node bedrock.js"
+  },
+  "dependencies": {
+    "bedrock-protocol": "latest"
+  }
+}
